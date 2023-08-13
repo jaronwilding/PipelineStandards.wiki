@@ -8,7 +8,7 @@ Documentation links will also be provided for all major versions, as well as lin
 
 ## Maya
 
-|Maya Version|Python Version|CMake|Windows Requirements|Linux Requirements|Apple Requirements
+|Maya Version|Python Version|CMake|Windows|Linux|Apple
 |--|--|--|--|--|--|
 |[2024]()|3.0.0|`CMake 3.22.1`|`VS 2022` `.NET 4.8.1`|`RHEL 8.6+` `DTS-11` `GCC 11.2.1`|`XCode 13.4+`|
 |[2023]()|`3.9.7`||`VS 2019` `.NET 4.8.1`|GCC 9.3.1|XCode 10.2.1|
