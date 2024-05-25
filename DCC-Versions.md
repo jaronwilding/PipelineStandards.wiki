@@ -61,5 +61,9 @@ Further details go here.
 
 ## Houdini
 
-|Version|Python Version|C++|Windows|Linux|Apple
-|--|--|--|--|--|--|
+|Version|Python Version(s)|Windows|Linux|Apple
+|--|--|--|--|--|
+|20.0|`3.10.0`|`vc143`|
+|19.5|`3.10.0`|`vc142`|
+|19.0|`3.10.0`|`vc142`|
+|18.5|`vc142`
